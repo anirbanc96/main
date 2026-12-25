@@ -51,6 +51,9 @@ slug: research
 
 <span style="font-size: 0.9em; font-weight: bold;">Ising Models on Inhomogeneous Random Graphs: Inference, Local Asymptotic Minimaxity, and Limit of Experiments.&nbsp; [<i class="ai ai-arxiv ai"></i>](https://arxiv.org/abs/2606.07065)</span>     
 <span style="font-size: 0.8em;"> [Somabha Mukherjee](https://www.somabha.com/), [Sanchayan Bhowal](https://www.sanchayanbhowal.su.domains/), Anirban Chatterjee, [Bhaswar B. Bhattacharya](http://www-stat.wharton.upenn.edu/~bhaswar/index.html).</span>
+<span>
+*(Major revision at The Annals of Statistics)*
+</span>
 
 <span style="font-size: 0.9em; font-weight: bold;">Asymptotic Normality of Subgraph Counts in Sparse Inhomogeneous Random Graphs.&nbsp; [<i class="ai ai-arxiv ai"></i>](https://arxiv.org/abs/2512.12937)</span>     
 <span style="font-size: 0.8em;">[Sayak Chatterjee](https://scholar.google.com/citations?user=9ipxbQMAAAAJ&hl=en), Anirban Chatterjee, [Abhinav Chakraborty](https://abhinavc3.github.io/), [Bhaswar B. Bhattacharya](http://www-stat.wharton.upenn.edu/~bhaswar/index.html).</span>
