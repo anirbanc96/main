@@ -51,7 +51,7 @@ slug: research
 
 <span style="font-size: 0.9em; font-weight: bold;">Ising Models on Inhomogeneous Random Graphs: Inference, Local Asymptotic Minimaxity, and Limit of Experiments.&nbsp; [<i class="ai ai-arxiv ai"></i>](https://arxiv.org/abs/2606.07065)</span>     
 <span style="font-size: 0.8em;"> [Somabha Mukherjee](https://www.somabha.com/), [Sanchayan Bhowal](https://www.sanchayanbhowal.su.domains/), Anirban Chatterjee, [Bhaswar B. Bhattacharya](http://www-stat.wharton.upenn.edu/~bhaswar/index.html).</span>
-<span>
+<span style="font-size: 0.8em;">
 *(Major revision at The Annals of Statistics)*
 </span>
 
